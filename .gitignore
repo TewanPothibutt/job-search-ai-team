@@ -1,0 +1,14 @@
+# Your private data - never commit these
+config.json
+master.txt
+bullets.json
+seen.json
+office/status.json
+runs/
+Applications/
+tuning_proposals/
+.env
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
