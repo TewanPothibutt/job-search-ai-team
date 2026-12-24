@@ -1,0 +1,6 @@
+{
+ "webhook_url": "PASTE_WEB_APP_URL_HERE",
+ "token": "YOUR_TOKEN_HERE",
+ "sheet_url": "https://docs.google.com/spreadsheets/d/YOUR_SHEET_ID/edit",
+ "drive_root_folder_id": "YOUR_DRIVE_FOLDER_ID"
+}

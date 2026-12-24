@@ -1,0 +1,5 @@
+[Paste the plain text of your master resume here.
+Fact Checker checks every number and risky phrase in generated resumes
+and letters against this file, so it must be the source of truth.
+Do NOT commit the real master.txt - it is in .gitignore.
+Rename this file to master.txt and fill it in.]

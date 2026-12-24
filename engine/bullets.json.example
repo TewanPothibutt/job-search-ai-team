@@ -1,0 +1,21 @@
+{
+  "skills": {
+    "presales": "[Skill group 1, e.g. Presales & Delivery: discovery, demos, POCs]",
+    "commercial": "[Skill group 2]",
+    "technical": "[Skill group 3]",
+    "tech_exp": "[Skill group 4]"
+  },
+  "oracle": [
+    "[One resume bullet, copied verbatim from your master resume]",
+    "[Another verbatim bullet]"
+  ],
+  "mits": [
+    "[One resume bullet, copied verbatim from your master resume]"
+  ],
+  "cloud_kinetics": [
+    "[One resume bullet, copied verbatim from your master resume]"
+  ],
+  "projects": [
+    ["[Project title]", "[One-line description, from your master resume]"]
+  ]
+}
